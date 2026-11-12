@@ -984,7 +984,7 @@ const ROUND2_5X4_BANK = [
   ["MEDIA", "DREAM", "CARED", "ADORE", "CHERISH"],
   ["WOMEN", "VENOM", "OVENS", "SHOVE", "PUSH"],
 
-  ["TOWNS", "ONSET", "STERN", "NURSE", "CAREGIVER"],
+  ["TOWNS", "ONSET", "STERN", "NURSE", "HOSPITAL"],
   ["ARMED", "REALM", "LARGE", "CLEAR", "TRANSPARENT"],
   ["ALIVE", "IDEAL", "DEALT", "HATED", "DESPISED"],
   ["TAXES", "STAGE", "AGENT", "BEGAN", "STARTED"],
@@ -5471,7 +5471,7 @@ let pick4TestIndex = 0;
 (function () {
   const testButton = document.getElementById("testPick4Btn");
 
-  let testIndex = 0;
+  let testIndex = ((Math.floor((getDailyNumber(0) + 1) / 5) % PICK4_TEST_BANK.length) + PICK4_TEST_BANK.length) % PICK4_TEST_BANK.length;
 
   window.startPick4 = function () {
     const puzzle = PICK4_TEST_BANK[testIndex];
