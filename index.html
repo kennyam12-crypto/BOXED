@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BOXED</title>
-  <!-- BOXED deployment refresh -->
 <meta property="og:title" content="BOXED — Daily Word Puzzle">
 <meta property="og:description" content="MORE THAN JUST WORDS. Play the daily BOXED puzzle.">
 <meta property="og:url" content="https://boxed-daily.com/">
@@ -56,8 +55,33 @@ body{
 #app{
   width:100%;
   max-width:var(--maxW);
+  touch-action:manipulation;
 }
-
+/* Original UPWIND handwritten signature */
+.boxed-signature {
+  background-image: url("data:image/png;base64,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");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right center;
+  width: 75px;
+  height: 25px;
+  pointer-events: none;
+  filter: brightness(.84);
+}
+@media (max-width: 480px) {
+  .boxed-signature { width: 60px; height: 20px; }
+}
+.clue-row .boxed-signature{
+  position:absolute;
+  left:calc(50% + 91px);
+  top:-12px;
+}
+@media (max-width:480px){
+  .clue-row .boxed-signature{
+    left:auto;
+    right:30px;
+  }
+}
 /* ---------- BOXED TITLE ---------- */
 
 .header{
@@ -260,22 +284,16 @@ body{
   letter-spacing:.08em;
   color:var(--tileTextGray);
   opacity:.28;
-  text-align:right;
+  text-align:left;
   width:auto;
-    position:absolute;
-left:calc(50% + 98px);
-top:-4px;
-    
+  position:absolute;
+  left:calc(50% - 166px);
+  top:-4px;
 }
-  @media (max-width: 480px) {
-  .verse-ref {
-    left: auto;
-    right: 36px;
-  }
-}
-  @media (max-width: 480px) {
-  .verse-ref {
-    transform: translateX(-6px);
+@media (max-width:480px){
+  .verse-ref{
+    right:auto;
+    left:30px;
   }
 }
 /* ---------- KEYBOARD ---------- */
@@ -576,6 +594,7 @@ top:-4px;
   <div class="clue-row">
   <div class="clue-text" id="clueText"></div>
   <div class="verse-ref">PROVERBS 3:5-6</div>
+    <div class="boxed-signature"></div>
 </div>
   
   <div class="kbwrap">
@@ -668,8 +687,8 @@ top:-4px;
 
     <ul class="modal-list">
       <li>
-  Complete a <strong>new word</strong> on each blank line. No <strong>duplicate letters</strong> may appear in any row.
-</li>
+      Complete a <strong>new word</strong> on each blank line. No <strong>duplicate letters</strong> may appear in any row.  
+      </li>
 
       <li>
   Reuse
@@ -701,7 +720,7 @@ it cannot be used again in that puzzle.
         <strong>fixed clue letters</strong>
         that cannot be changed.
       </li>
-
+<li>The clue for the final word appears after completing the preceding row.</li>
       <li>
         Solve every row to complete
         the daily puzzle.
@@ -1550,7 +1569,11 @@ let gameComplete = false;
 
 
 /* ---------- START A DAILY PUZZLE ---------- */
-
+function isBoxedChallengeDay() {
+  const day = getDailyNumber();
+  const value = ((day * 73 + 19) % 101 + 101) % 101;
+  return value < 34;
+}
 function loadPuzzle(puzzle){
 
  currentPuzzle = puzzle;
@@ -1564,8 +1587,10 @@ if (currentPuzzle.expandedMode === true) {
 
   currentPuzzle.fixed1 = fixedQuad.fixed1;
   currentPuzzle.fixed2 = fixedQuad.fixed2;
-  currentPuzzle.fixed3 = fixedQuad.fixed3;
-  currentPuzzle.fixed4 = fixedQuad.fixed4;
+  currentPuzzle.fixed3 = isBoxedChallengeDay()
+  ? null
+  : fixedQuad.fixed3;
+currentPuzzle.fixed4 = null;
 
 } else
 
@@ -1616,15 +1641,20 @@ console.log("AFTER GUESSES SETUP", puzzle.start, puzzle.start.length, guesses.le
   guesses[2][
     puzzle.fixed2.col
   ] = puzzle.fixed2.letter;
-if (puzzle.start.length === 4) {
-  guesses[3][
-    puzzle.fixed3.col
-  ] = puzzle.fixed3.letter;
-} 
-  
-if (puzzle.expandedMode === true) {
+if (
+  puzzle.start.length === 4 &&
+  puzzle.expandedMode !== true &&
+  puzzle.fixed3
+) {
   guesses[3][puzzle.fixed3.col] = puzzle.fixed3.letter;
-  guesses[3][puzzle.fixed4.col] = puzzle.fixed4.letter;
+}
+  
+if (
+  puzzle.expandedMode === true &&
+  !isBoxedChallengeDay() &&
+  puzzle.fixed3
+) {
+  guesses[3][puzzle.fixed3.col] = puzzle.fixed3.letter;
 }
 
 const completionPanel =
@@ -1673,21 +1703,20 @@ const rowCount = currentPuzzle.rowCount ||
 const colCount = currentPuzzle.start.length;
 board.style.setProperty("--cols", colCount);
   board.style.transform = colCount === 4 ? "translateX(-6px)" : "";
-  const verseRef = document.querySelector(".verse-ref");
-
+ const verseRef = document.querySelector(".verse-ref");
+const signature = document.querySelector(".clue-row .boxed-signature");
+const isPhone = window.innerWidth <= 480;
 if (verseRef) {
-  const isPhone = window.innerWidth <= 480;
-
-  if (colCount === 4) {
-    verseRef.style.left = "auto";
-    verseRef.style.right = isPhone
-      ? "calc(50% - 120px)"
-      : "calc(50% - 126px)";
-  } else {
-    verseRef.style.left = isPhone ? "calc(50% + 82px)" : "";
-    verseRef.style.right = "auto";
-  }
+  verseRef.style.right = "auto";
+  verseRef.style.left = colCount === 4
+    ? (isPhone ? "calc(50% - 125px)" : "calc(50% - 138px)")
+    : (isPhone ? "calc(50% - 150px)" : "calc(50% - 166px)");
 }
+if (signature) {
+  signature.style.transform = colCount === 4
+    ? (isPhone ? "translateX(-40px)" : "translateX(-40px)")
+    : "";
+} 
   for(
     let rowIndex = 0;
     rowIndex < rowCount;
@@ -1775,11 +1804,12 @@ if (verseRef) {
         );
 
      } else if (
-  currentPuzzle.expandedMode !== true &&
-  currentPuzzle.start.length === 4 &&
-  rowIndex === 3 &&
-  col === currentPuzzle.fixed3.col
-) { 
+currentPuzzle.expandedMode !== true &&
+currentPuzzle.start.length === 4 &&
+currentPuzzle.fixed3 &&
+rowIndex === 3 &&
+col === currentPuzzle.fixed3.col
+) {
 
   cell.textContent =
     currentPuzzle.fixed3.letter;
@@ -1794,16 +1824,12 @@ if (verseRef) {
 
 else if (
   currentPuzzle.expandedMode === true &&
+  !isBoxedChallengeDay() &&
+  currentPuzzle.fixed3 &&
   rowIndex === 3 &&
-  (
-    col === currentPuzzle.fixed3.col ||
-    col === currentPuzzle.fixed4.col
-  )
+  col === currentPuzzle.fixed3.col
 ) {
-  const fixedLetter =
-    col === currentPuzzle.fixed3.col
-      ? currentPuzzle.fixed3.letter
-      : currentPuzzle.fixed4.letter;
+  const fixedLetter = currentPuzzle.fixed3.letter;
 
   cell.textContent = fixedLetter;
   cell.classList.add("fixed", "anchor-letter");
@@ -2159,7 +2185,9 @@ function isFixedCell(rowIndex, col){
   if (
   currentPuzzle.expandedMode === true &&
   rowIndex === 3 &&
-  col === currentPuzzle.fixed4.col
+  currentPuzzle.fixed4 &&
+col === currentPuzzle.fixed4.col
+  
 ) {
   return true;
 }
@@ -2482,7 +2510,7 @@ function submitCurrentRow(){
     pulseRowGreen(1);
 const clueEl = document.getElementById("clueText");
 
-if (clueEl) {
+if (clueEl && currentPuzzle.start.length !== 4 && currentPuzzle.expandedMode !== true) {
   clueEl.style.opacity = "0";
   clueEl.style.transition = "none";
 
@@ -2555,6 +2583,11 @@ showToast(
   setTimeout(
     () => {
       currentRow = 3;
+     const finalClue = document.getElementById("clueText");
+if (finalClue) {
+  finalClue.style.transition = "opacity 10.2s ease-in-out";
+  finalClue.style.opacity = "1";
+} 
       enableAllKeys();
       renderBoard();
       const discarded1 = findDiscardedLetter(
@@ -2857,7 +2890,7 @@ new Audio("https://01a0991e-941a-73d3-b557-0fd6bba7fe5d.codepenusercontent.com/6
     isBoxUpMode = true;
     const round2Day = getDailyNumber(0) + 1;
 
-const round2Slot = ((round2Day % 5) + 5) % 5;
+const round2Slot = [0,4,2,4,1,4,3,4,4][((round2Day % 9) + 9) % 9];
 
 const useFourLetter = round2Slot === 2;
 
@@ -5462,7 +5495,37 @@ const PICK4_TEST_BANK = [
   {words:['KNIT','RINK','IRON','NORM'],clue:'STANDARD'},
   {words:['GLEN','LENS','NOSE','SNOW'],clue:'NOR’EASTER'},
   {words:['HERS','USER','RUDE','DRUM'],clue:'RHYTHM'},
-  {words:['MEAD','DATE','EDIT','TIDY'],clue:'NEAT'}
+   {words:['MEAD','DATE','EDIT','TIDY'],clue:'NEAT'},
+  {words:['LAPS','OPAL','FLOP','WOLF'],clue:'PACK'},
+  {words:['TURN','RANT','ARTS','SOAR'],clue:'ELEVATE'},
+  {words:['TECH','ACHE','CHAR','HARP'],clue:'ANGEL'},
+  {words:['STOW','TOWN','INTO','MINT'],clue:'FRESH'},
+  {words:['GUST','STAG','AGES','CAGE'],clue:'BIRD'},
+  {words:['ACTS','STAB','TUBA','BAIT'],clue:'WORMS'},
+  {words:['ASHY','WASH','SHOW','VOWS'],clue:'ALTAR'},
+  {words:['ROSE','SEAR','ARKS','BARK'],clue:'TRUNK'},
+  {words:['TUNA','NEAT','ANEW','WAVE'],clue:'GOODBYE'},
+    {words:['IDEA','SAID','KIDS','DUSK'],clue:'SUNSET'},
+  {words:['RODE','DEAR','YARD','ARMY'],clue:'MILITARY'},
+  {words:['THAN','ANTI','NAIL','LINE'],clue:'STRAIGHT'},
+  {words:['WITH','THIS','HOST','STOP'],clue:'QUIT'},
+  {words:['WIDE','OWED','DOWN','KNOW'],clue:'UNDERSTAND'},
+  {words:['EACH','ACRE','READ','DREW'],clue:'SKETCHED'},
+  {words:['TWIN','WINE','NEWS','KNEW'],clue:'AWARE'},
+  {words:['WITS','STIR','REST','TRUE'],clue:'INDISPUTABLE'},
+  {words:['TALK','ALTO','OVAL','LOVE'],clue:'AFFECTION'},
+  {words:['UNDO','DONE','OXEN','NEXT'],clue:'TURN'},
+  {words:['WHOM','HOME','OMEN','MEND'],clue:'REPAIR'},
+    {words:['SLIP','LIDS','IDOL','GOLD'],clue:'TREASURE'},
+  {words:['REAL','PLEA','ABLE','LAMB'],clue:'FLOCK'},
+  {words:['SEMI','ICES','NICE','COIN'],clue:'FLIP'},
+  {words:['ENVY','OVEN','CONE','NECK'],clue:'COLLAR'},
+  {words:['ECHO','SHOE','TOES','VEST'],clue:'THREE-PIECE'},
+  {words:['AWRY','WEAR','CREW','RICE'],clue:'PADDY'},
+  {words:['RUST','TSAR','ARMS','WARM'],clue:'TEPID'},
+  {words:['LEGS','GALE','AGED','DRAG'],clue:'PULL'},
+  {words:['AMID','MADE','DEAF','FLEA'],clue:'PARASITE'},
+  {words:['TUBE','BETS','STEM','MIST'],clue:'FOG'}
 ];
 
 let pick4TestIndex = 0;
@@ -5471,7 +5534,7 @@ let pick4TestIndex = 0;
 (function () {
   const testButton = document.getElementById("testPick4Btn");
 
-  let testIndex = ((Math.floor((getDailyNumber(0) + 1) / 5) % PICK4_TEST_BANK.length) + PICK4_TEST_BANK.length) % PICK4_TEST_BANK.length;
+ let testIndex = ((Math.floor((getDailyNumber(0) + 1) / 9) * 5 + [0,0,1,1,2,2,3,3,4][((getDailyNumber(0) + 1) % 9 + 9) % 9]) % PICK4_TEST_BANK.length + PICK4_TEST_BANK.length) % PICK4_TEST_BANK.length;
 
   window.startPick4 = function () {
     const puzzle = PICK4_TEST_BANK[testIndex];
@@ -5560,7 +5623,6 @@ next.style.display = "none";
 const pick4Footer = element("div", null,
   "text-align:center;margin-top:4px;font-family:Arial,sans-serif;color:#b9c5d8");
 if (window.matchMedia("(max-width: 600px)").matches) pick4Footer.style.transform = "translateY(-12px)";
-
 pick4Footer.innerHTML = `
 <div style="display:none;">
   <div style="font-size:12px;font-weight:bold;">
@@ -5569,7 +5631,7 @@ pick4Footer.innerHTML = `
   <div style="font-size:12px;margin-top:4px;">
     Daily Puzzle
   </div>
-  </div>
+ </div>
   <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:14px;margin-bottom:14px;">
   <button type="button" id="pickRulesBtn" style="background:#171c25;color:white;border:1px solid #587aa7;border-radius:20px;padding:10px 15px;cursor:pointer;">RULES</button>
   <button type="button" id="pickRound2Btn" disabled style="background:#171c25;color:#657080;border:1px solid #344052;border-radius:20px;padding:10px 15px;cursor:default;opacity:0.35;">ROUND <span style="color:#ff5364;font-weight:bold;">2</span></button>
@@ -5754,7 +5816,7 @@ setTimeout(() => {
   cell.style.setProperty("color", "#b9c2d3", "important");
 }
   }
-if (completedRow === 0) {
+if (completedRow === 2) {
   pick4Clue.style.opacity = "1";
 }
   // Permanently dim letters discarded in a completed transition.
@@ -5827,7 +5889,7 @@ document.addEventListener("click", function(event) {
     • After four selections, participating letters return.<br>
     • Complete all four four-letter words, using each letter only once per word.<br>
     • BACK removes entered letters, never fixed red letters.<br>
-    • Solve each word to reveal the next clue.</p>
+   • The clue for the final word appears after completing the third word.</p> 
     <p>Choose wisely. Every selection matters!</p>
     <div style="text-align:right;margin-top:24px;">
       <button id="closePick4Rules" style="background:none;border:none;color:#409cff;font-size:16px;cursor:pointer;">Close</button>
@@ -5886,7 +5948,5 @@ document.querySelectorAll("button").forEach(function(btn) {
   }
 });
 </script>
-</script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "789f32248699457999b1049dbe660189"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
+</script></body>
 </html>
